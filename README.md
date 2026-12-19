@@ -7,5 +7,6 @@
 - hero/hero_mo.mp4 — 메인 히어로 모바일 (1080×1350)
 - hero/*_poster.jpg — 영상 로딩 전 보여줄 첫 장면
 
-주소: https://cdn.jsdelivr.net/gh/MULTIPIPE/awonyu-media@<태그>/hero/hero_pc.mp4
-파일을 바꾸면 새 태그(v2, v3…)를 달고 스킨 주소의 태그도 바꾼다(캐시 때문에).
+주소: https://cdn.jsdelivr.net/gh/MULTIPIPE/awonyu-media@<커밋번호>/hero/hero_pc.mp4
+(지금 메인에 쓰는 커밋: ff9b28ca36e66b6aca1a45dd0b234073bf7f59c3)
+파일을 바꾸면 새로 커밋하고, 카페24 스킨 /index.html의 주소 속 커밋번호도 새 번호로 바꾼다(캐시 때문에 같은 주소는 안 바뀜).
